@@ -62,9 +62,10 @@ verifica și oricând din **Setări → Actualizări → „Caută actualizări�
 - **Windows, macOS, Linux**: „Actualizează acum” descarcă versiunea nouă, o
   instalează peste cea veche și repornește aplicația. Pe Linux, pachetul `.deb`
   cere parola o dată.
-- **Android**: „Descarcă versiunea …” deschide descărcarea în browser. Deschide
-  fișierul și apasă „Actualizează”. Pe Android, dezinstalarea ar șterge
-  progresul, actualizarea îl păstrează.
+- **Android** (de la 1.0.2): „Actualizează acum” descarcă versiunea nouă în
+  aplicație și deschide fereastra Android de instalare; apeși „Actualizează” și
+  gata. Prima dată Android cere „Permite din această sursă” pentru Lexora.
+  Progresul rămâne; dezinstalarea l-ar șterge, actualizarea nu.
 
 Aplicația se conectează la internet doar ca să citească lista de versiuni de pe
 GitHub: o dată pe zi la pornire și când apeși „Caută actualizări”. Fără internet
