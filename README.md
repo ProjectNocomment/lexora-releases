@@ -55,8 +55,9 @@ doar pentru Google Play.
 
 ## Actualizare
 
-Nu dezinstala aplicația ca să pui o versiune nouă. În Lexora: **Setări →
-Actualizări → „Caută actualizări”**.
+Nu dezinstala aplicația ca să pui o versiune nouă. Lexora verifică singură, o
+dată pe zi la pornire, și îți arată un mesaj când apare o versiune nouă. Poți
+verifica și oricând din **Setări → Actualizări → „Caută actualizări”**.
 
 - **Windows, macOS, Linux**: „Actualizează acum” descarcă versiunea nouă, o
   instalează peste cea veche și repornește aplicația. Pe Linux, pachetul `.deb`
@@ -65,6 +66,7 @@ Actualizări → „Caută actualizări”**.
   fișierul și apasă „Actualizează”. Pe Android, dezinstalarea ar șterge
   progresul, actualizarea îl păstrează.
 
-Aplicația se conectează la internet doar când apeși „Caută actualizări”, ca să
-citească lista de versiuni de pe GitHub. Fiecare actualizare de pe calculator
+Aplicația se conectează la internet doar ca să citească lista de versiuni de pe
+GitHub: o dată pe zi la pornire și când apeși „Caută actualizări”. Fără internet
+merge la fel, doar că nu află de versiunile noi. Fiecare actualizare de pe calculator
 este semnată, iar Lexora o refuză dacă semnătura nu se potrivește.
