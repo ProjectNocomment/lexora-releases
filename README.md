@@ -3,7 +3,14 @@
 Aplicație de învățat limbi străine pornind din română: engleză, spaniolă,
 franceză, japoneză, germană, italiană, coreeană, chineză, portugheză, rusă,
 hindi, arabă, turcă, olandeză, poloneză și suedeză. Merge fără internet și
-fără cont, pe Windows, macOS, Linux și Android.
+fără cont, pe Windows, macOS, Linux și Android. Interfața este în română sau
+în engleză, după limba telefonului sau a calculatorului.
+
+**In English:** Lexora teaches 15 languages (Spanish, French, Japanese, German,
+Italian, Korean, Chinese, Portuguese, Russian, Hindi, Arabic, Turkish, Dutch,
+Polish and Swedish) offline, without an account. The app opens in English on
+any device whose language is not Romanian; Settings → App language changes it.
+The download links are below, under “Assets”.
 
 Acest repository conține doar fișierele de instalare. Codul sursă este privat.
 
